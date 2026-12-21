@@ -1,0 +1,21 @@
+/* Shared styles (tokens live in tw-config.js) */
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-size:17px;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
+*{min-width:0}
+:focus-visible{outline:3px solid #D59B13;outline-offset:2px;border-radius:6px}
+input,select,textarea{font-size:16px}
+/* Indian scripts: switch every text face to the matching Noto font */
+:root:not([lang=en]) body,:root:not([lang=en]) .font-serif{font-family:var(--sf),"Source Sans 3",system-ui,sans-serif}
+:root[lang=ur] body,:root[lang=ks] body{line-height:2.1}
+/* Reveal on scroll */
+[data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.42,0,0,1),transform .9s cubic-bezier(.42,0,0,1)}
+[data-reveal].in{opacity:1;transform:none}
+/* Hide Google translator chrome */
+.goog-te-banner-frame,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}
+body{top:0!important}
+font[style]{background:transparent!important;box-shadow:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none}}
+/* Numbers stay left-to-right inside Urdu, Sindhi and Kashmiri pages */
+a[href^="tel"],[data-roll],.ltr{direction:ltr;unicode-bidi:isolate}
+[lang=sat]{font-family:"Noto Sans Ol Chiki",sans-serif}[lang="mni-Mtei"]{font-family:"Noto Sans Meetei Mayek",sans-serif}
+.font-brand{font-family:Cinzel,"Source Serif 4",Georgia,serif}
