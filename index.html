@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/logo-mark.png" type="image/png">
-<link rel="stylesheet" href="assets/tailwind.css">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/tailwind.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":["LegalService","Attorney"],"@id":"https://advocateprateekgupta.com/#legalservice","name":"Prateek Gupta, Advocate","url":"https://advocateprateekgupta.com/","logo":"https://advocateprateekgupta.com/assets/logo-mark.png","description":"Advocate practising before the Supreme Court of India and the Delhi High Court. Areas of practice include Special Leave Petitions, civil and criminal appeals, transfer petitions and writ petitions.","telephone":"+91-8595333579","availableLanguage":["English","Hindi","Bengali","Marathi","Telugu","Tamil","Gujarati","Urdu","Kannada","Odia","Malayalam","Punjabi"],"address":{"@type":"PostalAddress","streetAddress":"Chamber No. 209, C.K. Daphtary Block, Supreme Court of India, Tilak Marg","addressLocality":"New Delhi","addressRegion":"Delhi","postalCode":"110001","addressCountry":"IN"},"areaServed":{"@type":"Country","name":"India"},"founder":{"@id":"https://advocateprateekgupta.com/#person"}},{"@type":"Person","@id":"https://advocateprateekgupta.com/#person","name":"Prateek Gupta","honorificSuffix":"Advocate","jobTitle":"Advocate, Supreme Court of India and Delhi High Court","worksFor":{"@id":"https://advocateprateekgupta.com/#legalservice"}}]}
 </script>
@@ -35,24 +35,8 @@
 
     <div class="relative mt-12 md:mt-16 overflow-hidden rounded-2xl">
       <!-- Supreme Court line drawing (replace with a professional photo if you prefer) -->
-      <svg viewBox="0 0 1400 700" preserveAspectRatio="xMidYMid slice" class="block w-full aspect-[4/5] sm:aspect-[16/9] md:aspect-[16/7]" role="img" aria-label="Line drawing of the Supreme Court of India building">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C4FA8"/><stop offset=".55" stop-color="#16388C"/><stop offset="1" stop-color="#0B1D52"/></linearGradient>
-          <radialGradient id="lamp" cx=".3" cy=".25" r=".6"><stop offset="0" stop-color="#F3D98A" stop-opacity=".35"/><stop offset="1" stop-color="#F3D98A" stop-opacity="0"/></radialGradient>
-        </defs>
-        <rect width="1400" height="700" fill="url(#sky)"/><rect width="1400" height="700" fill="url(#lamp)"/>
-        <g fill="none" stroke="#D59B13" stroke-width="2.2" stroke-linejoin="round" transform="translate(40 40)">
-          <path d="M330 300a120 120 0 0 1 240 0" stroke-width="2.8"/><path d="M450 150v-30M438 132h24"/><path d="M345 300h210v22H345z"/>
-          <path d="M370 322v40M410 322v40M450 322v40M490 322v40M530 322v40"/>
-          <path d="M120 400l90-40h480l90 40"/><path d="M100 400h700v18H100z"/>
-          <path d="M140 418v170M190 418v170M240 418v170M290 418v170M340 418v170M390 418v170M510 418v170M560 418v170M610 418v170M660 418v170M710 418v170M760 418v170"/>
-          <path d="M420 418v170h60V418"/><path d="M432 588v-110a18 18 0 0 1 36 0v110"/>
-          <path d="M80 588h740M60 606h780M40 624h820"/>
-          <path d="M900 200v300M860 240h80M860 240l-28 70h56zM940 240l-28 70h56zM868 500h64" stroke="#F3D98A" stroke-opacity=".55"/>
-        </g>
-        <g fill="#F3D98A" fill-opacity=".5"><circle cx="1120" cy="120" r="1.6"/><circle cx="1210" cy="200" r="1.2"/><circle cx="1010" cy="90" r="1.4"/><circle cx="1290" cy="90" r="1.2"/></g>
-      </svg>
-      <div class="pointer-events-none absolute inset-0 bg-gradient-to-l from-navy/40 via-transparent to-transparent"></div>
+      <img src="assets/supreme-court.jpg?v=3" alt="The Supreme Court of India building, New Delhi" width="1600" height="839" fetchpriority="high" class="block w-full aspect-[4/5] sm:aspect-[16/9] md:aspect-[16/7] object-cover object-[50%_45%]">
+<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/60 via-navy/10 to-transparent md:bg-gradient-to-l md:from-navy/70 md:via-navy/20"></div>
 
       <div class="absolute inset-x-3 bottom-3 rounded-xl border border-ivory/25 bg-ivory/10 p-1.5 backdrop-blur-xl md:inset-x-auto md:bottom-auto md:end-8 md:top-1/2 md:w-[440px] md:-translate-y-1/2">
         <div class="rounded-lg bg-ivory">
@@ -155,8 +139,8 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="assets/i18n.js"></script>
-<script src="assets/insights-data.js"></script>
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/insights-data.js?v=3"></script>
 <script>
 {
   const icons = [
@@ -212,7 +196,7 @@
   document.addEventListener('langchange', drawPosts);
 }
 </script>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=3"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
