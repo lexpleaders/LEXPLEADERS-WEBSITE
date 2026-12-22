@@ -1,4 +1,16 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "headers": [
+  {
+   "source": "/assets/(.*)",
+   "headers": [{"key": "Cache-Control", "value": "public, max-age=300, must-revalidate"}]
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/assets/:path*",
+   "destination": "https://cdn.jsdelivr.net/gh/lexpleaders/lexpleaders-website@COMMIT_SHA/assets/:path*"
+  }
+ ]
 }
