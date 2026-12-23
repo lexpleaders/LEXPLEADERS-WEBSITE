@@ -1,0 +1,45 @@
+{
+ "slug": "transfer-petition-in-supreme-court",
+ "date": "2026-12-23",
+ "date_label": "23 Dec 2026",
+ "keyword": "transfer petition in supreme court",
+ "competition_day": "low",
+ "title_tag": "Transfer Petition in Supreme Court: Civil and Criminal",
+ "h1": "Transfer Petition in Supreme Court: How Cases Move Between States",
+ "meta": "How a transfer petition in Supreme Court works: Section 25 CPC, Section 446 BNSS, divorce case transfers, grounds the Court weighs and whether trial stops.",
+ "court": "Supreme Court",
+ "topic": "Limitation & Procedure",
+ "glyph": "S. 25 CPC",
+ "excerpt": "When the Supreme Court can move a civil, criminal or divorce case from one State to another, the grounds it weighs, and what filing does to the trial.",
+ "image_alt": "Supreme Court of India building, where a transfer petition in Supreme Court matters is heard",
+ "keywords_meta": "transfer petition in supreme court, transfer petition, Section 25 CPC, Section 446 BNSS, transfer of divorce case",
+ "links": [
+  [
+   "Section 25 of the Code of Civil Procedure, 1908",
+   "https://indiacode.ecourtsindia.com/cpc/section/25/"
+  ],
+  [
+   "<em>Santhini v. Vijaya Venketesh</em>",
+   "https://indiankanoon.org/doc/184536583/"
+  ]
+ ],
+ "sources": "Code of Civil Procedure, 1908, Section 25; Bharatiya Nagarik Suraksha Sanhita, 2023, Section 446; Constitution of India, Article 139A; <a href=\"https://indiankanoon.org/doc/184536583/\" class=\"underline\" target=\"_blank\" rel=\"noopener\">Santhini v. Vijaya Venketesh (2018) 1 SCC 1</a>.",
+ "faq": [
+  [
+   "Who can transfer a case from one State to another?",
+   "Only the Supreme Court of India. Civil cases are transferred under Section 25 of the Code of Civil Procedure, 1908, and criminal cases under Section 446 of the Bharatiya Nagarik Suraksha Sanhita, 2023. A High Court can transfer cases only within its own State."
+  ],
+  [
+   "Does filing a transfer petition stop the trial court?",
+   "No. The case in the lower court continues unless the Supreme Court passes a specific stay order. Parties should keep attending the trial court until then."
+  ],
+  [
+   "Can a husband file a transfer petition in a divorce case?",
+   "Yes. The Supreme Court often gives weight to the wife's convenience, but a husband may also seek transfer by showing genuine hardship. Each case depends on its own facts."
+  ],
+  [
+   "Can the Supreme Court order video conferencing instead of transfer?",
+   "In Santhini v. Vijaya Venketesh (2018) 1 SCC 1, the Supreme Court held that it cannot direct video conferencing while deciding a transfer petition in a matrimonial case. After settlement efforts fail, the Family Court may use it if both parties consent."
+  ]
+ ]
+}
