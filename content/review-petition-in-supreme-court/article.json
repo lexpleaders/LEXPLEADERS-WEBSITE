@@ -1,0 +1,45 @@
+{
+ "slug": "review-petition-in-supreme-court",
+ "date": "2026-12-25",
+ "date_label": "25 Dec 2026",
+ "keyword": "review petition in supreme court",
+ "competition_day": "low",
+ "title_tag": "Review Petition in Supreme Court: Grounds and Time Limit",
+ "h1": "Review Petition in Supreme Court: Grounds, Time Limit and Procedure",
+ "meta": "How a review petition in Supreme Court works under Article 137: the 30-day time limit, grounds allowed, hearing by circulation and the one-review rule.",
+ "court": "Supreme Court",
+ "topic": "Limitation & Procedure",
+ "glyph": "Art. 137",
+ "excerpt": "When the Supreme Court will reconsider its own judgment, the 30-day limit, the grounds that work and fail, and how review petitions are heard.",
+ "image_alt": "Supreme Court of India building, where a review petition in Supreme Court matters is decided",
+ "keywords_meta": "review petition in supreme court, review petition, Article 137, Order XLVII Supreme Court Rules 2013, review petition time limit",
+ "links": [
+  [
+   "Supreme Court Rules, 2013",
+   "https://main.sci.gov.in/sites/default/files/Supreme%20Court%20Rules%2C%202013.pdf"
+  ],
+  [
+   "<em>P.T. Mohan v. Registrar, Supreme Court of India</em>",
+   "https://www.livelaw.in/supreme-court/supreme-court-review-petition-oral-arguments-p-t-mohan-vs-registrar-supreme-court-of-india-2023-livelaw-sc-379-227726"
+  ]
+ ],
+ "sources": "Constitution of India, Article 137; <a href=\"https://main.sci.gov.in/sites/default/files/Supreme%20Court%20Rules%2C%202013.pdf\" class=\"underline\" target=\"_blank\" rel=\"noopener\">Supreme Court Rules, 2013, Order XLVII</a>; Code of Civil Procedure, 1908, Order XLVII Rule 1; Kamlesh Verma v. Mayawati (2013) 8 SCC 320.",
+ "faq": [
+  [
+   "What is the time limit for a review petition in the Supreme Court?",
+   "Thirty days from the date of the judgment or order sought to be reviewed, under Order XLVII Rule 2 of the Supreme Court Rules, 2013. A delayed petition needs an application for condonation of delay, which the Court may or may not allow."
+  ],
+  [
+   "Is a review petition heard in open court?",
+   "Ordinarily no. Under Order XLVII Rule 3, review petitions are disposed of by circulation in chambers without oral arguments, unless the Court orders otherwise. In death sentence cases, a limited oral hearing in open court is required."
+  ],
+  [
+   "Can a second review petition be filed?",
+   "No. Once a review petition is decided, Order XLVII Rule 5 bars any further application for review in the same matter. A curative petition may lie only in rare cases."
+  ],
+  [
+   "What is the difference between a review petition and an appeal?",
+   "An appeal goes to a higher court to re-examine the decision. A review petition asks the same court to correct a patent error in its own judgment. It cannot be used to reargue the case."
+  ]
+ ]
+}
