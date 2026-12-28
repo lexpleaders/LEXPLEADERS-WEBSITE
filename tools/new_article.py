@@ -175,6 +175,10 @@ def main(folder):
     # featured image for the Google Business Profile post (see tools/gbp_image.py)
     import gbp_image
     gbp_image.main(folder)
+
+    # RSS feed with the post text and image; Make.com posts new items to the Business Profile
+    import feed
+    feed.main()
     print(json.dumps({'page': f'blog/{slug}.html', 'words': words, 'read_min': read,
                       'title_len': len(a['title_tag']), 'meta_len': len(a['meta'])}))
 

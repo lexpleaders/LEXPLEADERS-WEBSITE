@@ -23,11 +23,10 @@ def key_points(md):
     return [l[2:].strip() for l in m.group(1).strip().split('\n')] if m else []
 
 
-def main(folder):
+def summary_for(folder):
+    """The post text: heading, excerpt, key points, link line and disclaimer (max 1500 chars)."""
     a = json.load(open(os.path.join(folder, 'article.json')))
     md = open(os.path.join(folder, 'body.md')).read()
-    cfg = json.load(open('content/gbp.json'))
-    url = f'{SITE}/blog/{a["slug"]}'
     head = f'{a["h1"]}\n\n{a["excerpt"]}\n\nKey points:\n'
     tail = '\n\nRead the full article on the website. For general information only; not legal advice.'
     pts = ''
@@ -39,6 +38,14 @@ def main(folder):
     summary = head + pts.rstrip('\n') + tail
     assert len(summary) <= LIMIT, len(summary)
     assert not re.search(r'\+?\d[\d\s-]{8,}\d', summary), 'no phone numbers in GBP posts'
+    return summary
+
+
+def main(folder):
+    a = json.load(open(os.path.join(folder, 'article.json')))
+    cfg = json.load(open('content/gbp.json'))
+    url = f'{SITE}/blog/{a["slug"]}'
+    summary = summary_for(folder)
     args = {
         'location_name': cfg['location_name'],
         'language_code': 'en-IN',

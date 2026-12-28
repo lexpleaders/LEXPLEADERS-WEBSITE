@@ -59,8 +59,9 @@ python3 tools/seo_score.py blog/<slug>.html "<keyword>"
 The score must be **95-100**. Fix the text and rebuild until it is. new_article.py also updates
 assets/insights-data.js (the newest post becomes featured), sitemap.xml, the static article list in
 blog.html (tools/blog_static.py, so Google can crawl /blog without JavaScript) and makes the
-Google Business Profile image assets/gbp/<slug>.jpg (tools/gbp_image.py). Look at the image
-before committing: the heading must be fully visible and not cut off. Add the entry to the top of
+Google Business Profile image assets/gbp/<slug>.jpg (tools/gbp_image.py) and rewrites the RSS feed
+assets/feed.xml (tools/feed.py). Look at the image before committing: the heading must be fully
+visible and not cut off. Add the entry to the top of
 `content/log.json`, with date, competition_day, keyword, volume_in, kd, slug and related terms.
 
 ## 5. Commit and push
@@ -96,17 +97,20 @@ With Composio google_search_console (site `sc-domain:advocateprateekgupta.com`):
   Also inspect the previous days' articles and report any that are still not indexed.
 The "Request indexing" button has no API, so give the owner the inspectionResultLink to click.
 
-## 7b. Google Business Profile post
-Composio `google_business_profile` (location in `content/gbp.json`). Only after the deployment is READY
-and the image URL returns 200:
-```
-python3 tools/gbp_post.py content/<slug>
-```
-Pass the printed arguments unchanged to `GOOGLE_BUSINESS_PROFILE_CREATE_LOCAL_POST`: a STANDARD post
-with the heading, excerpt and key points, a "Learn more" button to the article and the featured image.
-The text follows BCI Rule 36 like the article; never add a phone number, offer or claim to it.
-Note the returned post name and its state (`LIVE`, or `PROCESSING` while Google reviews it). If Google
-rejects the post, report the reason; the article itself stays live.
+## 7b. Google Business Profile post (automatic, through the feed)
+The post is made by a free Make.com scenario owned by the site owner: it watches
+https://advocateprateekgupta.com/feed.xml and creates a "What's New" post on the profile
+"Advocate Prateek Gupta" with the item's description as the text, its image and a "Learn more"
+button to the article. Nothing to call here. After the deployment is READY, check:
+- `/feed.xml` returns 200 and its first `<item>` is today's article (title, link, description);
+- the item's image URL `/assets/gbp/<slug>.jpg` returns 200, image/jpeg.
+The post text is built by tools/gbp_post.py (`summary_for`): BCI Rule 36, information only;
+never add a phone number, offer or claim to it. Make checks the feed about every 15 minutes, so
+report the GBP post as "queued via feed" unless you can see it live.
+(Optional: if a working Composio google_business_profile connection exists and `content/gbp.json`
+holds a real location, the same post can be made directly with `python3 tools/gbp_post.py
+content/<slug>` and GOOGLE_BUSINESS_PROFILE_CREATE_LOCAL_POST; then the Make scenario must be
+off, so the article is not posted twice.)
 
 ## 8. Report
 Send the owner one short message:
@@ -115,7 +119,7 @@ Send the owner one short message:
 - the live URL;
 - the SEO score;
 - the Google status, with the Request-indexing link;
-- the Google Business Profile post status, with the image URL.
+- the Google Business Profile status: feed updated with today's item (image URL), posted by Make.
 
 If any step fails, report exactly which one and leave nothing half-published: either the
 deployment is READY with the new page, or nothing changed on the live site.

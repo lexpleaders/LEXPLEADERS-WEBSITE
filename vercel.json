@@ -4,10 +4,32 @@
  "headers": [
   {
    "source": "/assets/(.*)",
-   "headers": [{"key": "Cache-Control", "value": "public, max-age=300, must-revalidate"}]
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, must-revalidate"
+    }
+   ]
+  },
+  {
+   "source": "/feed.xml",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, must-revalidate"
+    },
+    {
+     "key": "Content-Type",
+     "value": "application/rss+xml; charset=utf-8"
+    }
+   ]
   }
  ],
  "rewrites": [
+  {
+   "source": "/feed.xml",
+   "destination": "https://cdn.jsdelivr.net/gh/lexpleaders/lexpleaders-website@COMMIT_SHA/assets/feed.xml"
+  },
   {
    "source": "/assets/:path*",
    "destination": "https://cdn.jsdelivr.net/gh/lexpleaders/lexpleaders-website@COMMIT_SHA/assets/:path*"
