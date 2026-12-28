@@ -171,6 +171,10 @@ def main(folder):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import blog_static
     blog_static.main()
+
+    # featured image for the Google Business Profile post (see tools/gbp_image.py)
+    import gbp_image
+    gbp_image.main(folder)
     print(json.dumps({'page': f'blog/{slug}.html', 'words': words, 'read_min': read,
                       'title_len': len(a['title_tag']), 'meta_len': len(a['meta'])}))
 

@@ -57,7 +57,10 @@ python3 tools/new_article.py content/<slug>
 python3 tools/seo_score.py blog/<slug>.html "<keyword>"
 ```
 The score must be **95-100**. Fix the text and rebuild until it is. new_article.py also updates
-assets/insights-data.js (the newest post becomes featured) and sitemap.xml. Add the entry to the top of
+assets/insights-data.js (the newest post becomes featured), sitemap.xml, the static article list in
+blog.html (tools/blog_static.py, so Google can crawl /blog without JavaScript) and makes the
+Google Business Profile image assets/gbp/<slug>.jpg (tools/gbp_image.py). Look at the image
+before committing: the heading must be fully visible and not cut off. Add the entry to the top of
 `content/log.json`, with date, competition_day, keyword, volume_in, kd, slug and related terms.
 
 ## 5. Commit and push
@@ -68,7 +71,7 @@ Note the pushed commit SHA (`git rev-parse HEAD`).
 
 ## 6. Deploy to Vercel (production)
 ```
-python3 tools/deploy_manifest.py <commit_sha> blog/<slug>.html
+python3 tools/deploy_manifest.py <commit_sha> blog/<slug>.html blog.html
 ```
 This writes `/tmp/vercel_files.json`. Call Vercel `create_deployment` with:
 - teamId `team_oBkDU5yDne7xmhmQlPjUflNy` and skipAutoDetectionConfirmation "1";
@@ -80,6 +83,10 @@ Files listed by sha are already stored on Vercel. If Vercel answers `missing_fil
 inline (`encoding: "utf-8"`, `data: <file text>`). Wait until `get_deployment` shows READY.
 Check with `web_fetch_vercel_url` on `https://advocateprateekgupta.vercel.app/blog/<slug>`: status 200,
 correct title. Also check `/assets/insights-data.js?v=3`: the header x-jsd-version must equal the commit SHA.
+Compare every inlined page with the built file (fetch `/blog/<slug>` and `/blog`, save the `text` field and
+`diff` it against the local file, ignoring only a trailing newline). The files are copied into the
+deployment call by hand, so any difference is a copying error: fix it and deploy again.
+Also check `/assets/gbp/<slug>.jpg` returns 200 with content-type image/jpeg.
 Do not change index.html or the other pages.
 
 ## 7. Google
@@ -89,13 +96,26 @@ With Composio google_search_console (site `sc-domain:advocateprateekgupta.com`):
   Also inspect the previous days' articles and report any that are still not indexed.
 The "Request indexing" button has no API, so give the owner the inspectionResultLink to click.
 
+## 7b. Google Business Profile post
+Composio `google_business_profile` (location in `content/gbp.json`). Only after the deployment is READY
+and the image URL returns 200:
+```
+python3 tools/gbp_post.py content/<slug>
+```
+Pass the printed arguments unchanged to `GOOGLE_BUSINESS_PROFILE_CREATE_LOCAL_POST`: a STANDARD post
+with the heading, excerpt and key points, a "Learn more" button to the article and the featured image.
+The text follows BCI Rule 36 like the article; never add a phone number, offer or claim to it.
+Note the returned post name and its state (`LIVE`, or `PROCESSING` while Google reviews it). If Google
+rejects the post, report the reason; the article itself stays live.
+
 ## 8. Report
 Send the owner one short message:
 - the keyword (volume, difficulty, high/low day);
 - the SEO title and meta description;
 - the live URL;
 - the SEO score;
-- the Google status, with the Request-indexing link.
+- the Google status, with the Request-indexing link;
+- the Google Business Profile post status, with the image URL.
 
 If any step fails, report exactly which one and leave nothing half-published: either the
 deployment is READY with the new page, or nothing changed on the live site.
