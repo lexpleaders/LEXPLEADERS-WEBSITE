@@ -1,0 +1,27 @@
+{
+ "slug": "habeas-corpus-writ-india",
+ "date": "2026-12-28",
+ "date_label": "28 Dec 2026",
+ "keyword": "habeas corpus",
+ "competition_day": "high",
+ "title_tag": "Habeas Corpus in India: Meaning, Article 32 and 226",
+ "h1": "Habeas Corpus in India: A Plain-English Guide to the Writ",
+ "meta": "What habeas corpus means in India: the writ under Articles 32 and 226, Article 22 safeguards, preventive detention, landmark cases and the Emergency.",
+ "court": "Supreme Court",
+ "topic": "Constitutional",
+ "glyph": "Habeas",
+ "excerpt": "What the writ of habeas corpus is, where it comes from in the Constitution, how courts test a detention, and the cases that shaped it.",
+ "image_alt": "Supreme Court of India building, New Delhi, where a habeas corpus petition may be filed under Article 32",
+ "keywords_meta": "habeas corpus, writ of habeas corpus, habeas corpus petition, habeas corpus meaning, article 32, article 226, illegal detention",
+ "links": [
+  ["Article 22(2)", "https://indiankanoon.org/doc/581566/"],
+  ["Kanu Sanyal v. District Magistrate, Darjeeling", "https://indiankanoon.org/doc/953550/"]
+ ],
+ "sources": "Constitution of India, Articles 21, 22, 32, 226 and 359; <em>Kanu Sanyal v. District Magistrate, Darjeeling</em> (1973); <em>Ghulam Sarwar v. Union of India</em> (1966); <em>Rudul Sah v. State of Bihar</em> (1983); <em>Nithya Anand Raghavan v. State (NCT of Delhi)</em> (2017); <em>ADM Jabalpur v. Shivkant Shukla</em> (1976); <em>K.S. Puttaswamy v. Union of India</em> (2017).",
+ "faq": [
+  ["What is a writ of habeas corpus?", "It is an order of a court directing the person or authority holding someone to show that the detention is lawful. If it is not, the court can order release. In India, the Supreme Court issues it under Article 32 and the High Courts under Article 226."],
+  ["Is the detained person always produced in court?", "No. In Kanu Sanyal v. District Magistrate, Darjeeling (1973), the Supreme Court held that production of the body is not an essential part of the writ. The court can examine the legality of the detention without it."],
+  ["Can habeas corpus be suspended during an Emergency?", "Since the 44th Amendment of 1978, Article 359 does not allow the President to suspend the right to move the courts for the enforcement of Articles 20 and 21. The ADM Jabalpur majority view was overruled in K.S. Puttaswamy v. Union of India (2017)."],
+  ["Can compensation be awarded in a habeas corpus case?", "The Supreme Court has awarded compensation for illegal detention. In Rudul Sah v. State of Bihar (1983), a man held in jail for over fourteen years after his acquittal was awarded a further Rs. 30,000 as an interim measure."]
+ ]
+}
