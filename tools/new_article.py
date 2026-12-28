@@ -13,7 +13,8 @@ content/<slug>/ must contain:
                 sources (HTML string), faq [[q, a], ...]
 
 It writes blog/<slug>.html, adds the post to assets/insights-data.js (as the featured post),
-adds the URL to sitemap.xml and does NOT touch any other page. Only CSS classes that already
+adds the URL to sitemap.xml, refreshes the static article list in blog.html
+(tools/blog_static.py) and does NOT touch any other page. Only CSS classes that already
 exist in assets/tailwind.css are used, so no stylesheet rebuild is needed.
 """
 import html, json, re, sys, os
@@ -165,6 +166,11 @@ def main(folder):
         sm = sm.replace('</urlset>', loc + '</urlset>')
     sm = re.sub(r'(<loc>https://advocateprateekgupta.com/blog</loc><lastmod>)[^<]+', r'\g<1>' + date, sm)
     open('sitemap.xml', 'w').write(sm)
+
+    # keep blog.html crawlable: plain links to every article (see tools/blog_static.py)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import blog_static
+    blog_static.main()
     print(json.dumps({'page': f'blog/{slug}.html', 'words': words, 'read_min': read,
                       'title_len': len(a['title_tag']), 'meta_len': len(a['meta'])}))
 
