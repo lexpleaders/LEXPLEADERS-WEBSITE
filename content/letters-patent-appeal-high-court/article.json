@@ -1,0 +1,45 @@
+{
+ "slug": "letters-patent-appeal-high-court",
+ "date": "2026-12-29",
+ "date_label": "29 Dec 2026",
+ "keyword": "letters patent appeal",
+ "competition_day": "low",
+ "title_tag": "Letters Patent Appeal (LPA) in High Court: Rules and Limits",
+ "h1": "Letters Patent Appeal (LPA) in the High Court: A Plain-English Guide",
+ "meta": "What a letters patent appeal (LPA) is, when it lies from a single judge to a Division Bench, when it is barred, and the 30-day time limit in the High Court.",
+ "court": "Delhi High Court",
+ "topic": "Appeals & Procedure",
+ "glyph": "LPA",
+ "excerpt": "How an intra-court appeal from a single judge to a Division Bench works: Clause 10, writ cases, the bars on appeal, Section 100A CPC and the 30-day limit.",
+ "image_alt": "Supreme Court of India building, New Delhi, illustrating the law on a letters patent appeal in the High Court",
+ "keywords_meta": "letters patent appeal, LPA, intra-court appeal, clause 10 letters patent, division bench appeal, LPA limitation",
+ "links": [
+  [
+   "Limitation Act, 1963",
+   "https://www.indiacode.nic.in/handle/123456789/1565?locale=en"
+  ],
+  [
+   "<em>Ram Kishan Fauji v. State of Haryana</em>",
+   "https://api.sci.gov.in/supremecourt/2016/18320/18320_2016_Judgement_21-Mar-2017.pdf"
+  ]
+ ],
+ "sources": "Letters Patent of the Lahore High Court, 1919, Clause 10; Delhi High Court Act, 1966, Section 10; Code of Civil Procedure, 1908, Section 100A; Limitation Act, 1963, Article 117 and Section 5; <a href=\"https://api.sci.gov.in/supremecourt/2016/18320/18320_2016_Judgement_21-Mar-2017.pdf\" class=\"underline\" target=\"_blank\" rel=\"noopener\"><em>Ram Kishan Fauji v. State of Haryana</em> (2017)</a>.",
+ "faq": [
+  [
+   "What is a letters patent appeal?",
+   "It is an intra-court appeal from the judgment of a single judge of a High Court to a Division Bench of the same High Court, under the appeal clause of that court's Letters Patent."
+  ],
+  [
+   "What is the time limit for a letters patent appeal?",
+   "Thirty days from the date of the decree or order, under Article 117 of the Limitation Act, 1963. A late appeal can be filed with an application for condonation of delay under Section 5, showing sufficient cause."
+  ],
+  [
+   "Does a letters patent appeal lie against an order under Article 227?",
+   "No. Clause 10 excludes orders made in the exercise of the power of superintendence, which is now found in Article 227. Orders in criminal or revisional jurisdiction are also excluded."
+  ],
+  [
+   "Can a letters patent appeal be filed after a single judge decides a first appeal?",
+   "No. Section 100A of the Code of Civil Procedure, 1908 bars any further appeal where a single judge hears and decides an appeal from an original or appellate decree or order."
+  ]
+ ]
+}
