@@ -1,0 +1,27 @@
+{
+ "slug": "writ-of-mandamus-india",
+ "date": "2026-12-30",
+ "date_label": "30 Dec 2026",
+ "keyword": "writ of mandamus",
+ "competition_day": "high",
+ "title_tag": "Writ of Mandamus in India: Meaning, Grounds and Limits",
+ "h1": "Writ of Mandamus in India: A Plain-English Guide",
+ "meta": "What a writ of mandamus is in India: its meaning, Articles 32 and 226, the conditions for issue, where it does not reach, and the leading cases.",
+ "court": "Supreme Court",
+ "topic": "Constitutional",
+ "glyph": "Mandamus",
+ "excerpt": "What the writ of mandamus is, when courts issue it, who it can be issued against, its limits and the idea of continuing mandamus.",
+ "image_alt": "Supreme Court of India building, New Delhi, where a writ of mandamus may be sought under Article 32",
+ "keywords_meta": "writ of mandamus, mandamus, mandamus meaning, writ of mandamus in india, article 32, article 226, continuing mandamus",
+ "links": [
+  ["<em>Mani Subrat Jain v. State of Haryana</em>", "https://indiankanoon.org/doc/176845/"],
+  ["Article 226", "https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/"]
+ ],
+ "sources": "Constitution of India, Articles 32, 226 and 361; <em>Mani Subrat Jain v. State of Haryana</em> (1976); <em>Anandi Mukta Sadguru Trust v. V.R. Rudani</em> (1989); <em>Vineet Narain v. Union of India</em> (1998).",
+ "faq": [
+  ["What is a writ of mandamus?", "It is an order of a court directing a person or authority to perform a public or legal duty that it has failed or refused to perform. In India, the Supreme Court issues it under Article 32 and the High Courts under Article 226."],
+  ["Can a writ of mandamus be issued against a private company?", "Generally not for purely private rights. But in Anandi Mukta Sadguru Trust v. V.R. Rudani (1989), the Supreme Court held that mandamus may lie against a private body that performs a public duty."],
+  ["Can mandamus be issued against the President or a Governor?", "Article 361 provides that the President and Governors are not answerable to any court for the exercise and performance of the powers and duties of their office. So mandamus is generally not issued against them personally for those acts."],
+  ["What is continuing mandamus?", "It is an approach in which the court keeps a case pending and issues directions from time to time to supervise compliance. Vineet Narain v. Union of India (1998), arising from the Jain hawala case, is a well-known example."]
+ ]
+}
