@@ -1,0 +1,27 @@
+{
+ "slug": "statutory-bail-section-187-bnss",
+ "date": "2026-12-31",
+ "date_label": "31 Dec 2026",
+ "keyword": "statutory bail",
+ "competition_day": "low",
+ "title_tag": "Statutory Bail in India: 60/90 Days Under Section 187 BNSS",
+ "h1": "Statutory Bail in India: A Plain-English Guide to Default Bail",
+ "meta": "What statutory bail (default bail) is under Section 187(3) BNSS: the 60 and 90 day limits, how days are counted, special laws and how the right is lost.",
+ "court": "Supreme Court",
+ "topic": "Criminal",
+ "glyph": "S. 187",
+ "excerpt": "What statutory or default bail is, the 60 and 90 day limits under the BNSS, how the period is counted and why the right must be claimed in time.",
+ "image_alt": "Supreme Court of India building, New Delhi, whose rulings shape the right to statutory bail",
+ "keywords_meta": "statutory bail, default bail, section 187 bnss, section 167(2) crpc, 60 days 90 days bail, indefeasible right",
+ "links": [
+  ["<em>M. Ravindran v. Intelligence Officer, DRI</em>", "https://api.sci.gov.in/supremecourt/2020/8936/8936_2020_39_1501_24488_Judgement_26-Oct-2020.pdf"],
+  ["Bharatiya Nagarik Suraksha Sanhita, 2023", "https://www.livelaw.in/top-stories/right-to-default-bail-under-bharatiya-nagarik-suraksha-sanhita-282457"]
+ ],
+ "sources": "Bharatiya Nagarik Suraksha Sanhita, 2023, Section 187; Code of Criminal Procedure, 1973, Section 167(2); Unlawful Activities (Prevention) Act, 1967, Section 43D(2); NDPS Act, 1985, Section 36A(4); <em>M. Ravindran v. Intelligence Officer, DRI</em> (2020); <em>Enforcement Directorate v. Kapil Wadhawan</em> (2023).",
+ "faq": [
+  ["What is the difference between statutory bail and default bail?", "There is no difference. Both terms describe bail that arises because the chargesheet was not filed within the period fixed by law, now Section 187(3) of the BNSS."],
+  ["When does the right to statutory bail arise?", "Under Section 187(3) BNSS, after 90 days for offences punishable with death, life imprisonment or imprisonment for ten years or more, and after 60 days for other offences, counted from the date of first remand."],
+  ["Is statutory bail lost if the chargesheet is filed later?", "If the accused applied for bail after the period ended and before the chargesheet was filed, the right survives. If no application was made before the chargesheet was filed, the right is lost, as explained in M. Ravindran v. Intelligence Officer, DRI (2020)."],
+  ["Do special laws change the time limit?", "Yes. For example, Section 43D(2) of the UAPA allows extension up to 180 days, and Section 36A(4) of the NDPS Act allows 180 days, extendable up to one year, for certain offences."]
+ ]
+}
