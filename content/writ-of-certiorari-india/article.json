@@ -1,0 +1,27 @@
+{
+ "slug": "writ-of-certiorari-india",
+ "date": "2027-01-01",
+ "date_label": "1 Jan 2027",
+ "keyword": "writ of certiorari",
+ "competition_day": "high",
+ "title_tag": "Writ of Certiorari in India: Meaning, Grounds and Limits",
+ "h1": "Writ of Certiorari in India: A Plain-English Guide",
+ "meta": "What a writ of certiorari is in India: its meaning, Articles 32 and 226, the grounds for issue, how it differs from prohibition, and its limits.",
+ "court": "Supreme Court",
+ "topic": "Constitutional",
+ "glyph": "Certiorari",
+ "excerpt": "What the writ of certiorari is, the grounds on which courts quash orders, how it differs from prohibition, and where it does not reach.",
+ "image_alt": "Supreme Court of India building, New Delhi, where a writ of certiorari may be sought under Article 32",
+ "keywords_meta": "writ of certiorari, certiorari, certiorari meaning, writ of certiorari in india, article 32, article 226, certiorari and prohibition",
+ "links": [
+  ["<em>Hari Vishnu Kamath v. Syed Ahmad Ishaque</em>", "https://indiankanoon.org/doc/1450722/"],
+  ["Article 226", "https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/"]
+ ],
+ "sources": "Constitution of India, Articles 32, 136, 226 and 227; <em>Hari Vishnu Kamath v. Syed Ahmad Ishaque</em> (1955); <em>Whirlpool Corporation v. Registrar of Trade Marks</em> (1998); <em>Radhey Shyam v. Chhabi Nath</em> (2015) 5 SCC 423.",
+ "faq": [
+  ["What is a writ of certiorari?", "It is an order by which a superior court calls for the record of a lower court, tribunal or authority and quashes a decision made without jurisdiction, in excess of jurisdiction, in breach of natural justice or with an error apparent on the face of the record. In India, the Supreme Court issues it under Article 32 and the High Courts under Article 226."],
+  ["What is the difference between certiorari and prohibition?", "Prohibition is sought while proceedings are pending, to stop a body from acting without jurisdiction. Certiorari is sought after a decision has been made, to quash that decision."],
+  ["Can a writ of certiorari be issued against an order of a civil court?", "No. In Radhey Shyam v. Chhabi Nath (2015), the Supreme Court held that judicial orders of civil courts are not amenable to a writ of certiorari under Article 226. They may be challenged under the High Court's supervisory jurisdiction in Article 227."],
+  ["Can the High Court re-examine facts in a certiorari petition?", "Generally not. The jurisdiction is supervisory, not appellate. In Hari Vishnu Kamath v. Syed Ahmad Ishaque, the Supreme Court said findings of fact of the lower body are not reviewed, even if they are erroneous."]
+ ]
+}
