@@ -1,0 +1,27 @@
+{
+ "slug": "quashing-of-fir-in-high-court",
+ "date": "2027-01-02",
+ "date_label": "2 Jan 2027",
+ "keyword": "quashing of fir in high court",
+ "competition_day": "low",
+ "title_tag": "Quashing of FIR in High Court: Grounds, Law and Process",
+ "h1": "Quashing of FIR in High Court: A Plain-English Guide",
+ "meta": "How quashing of FIR in High Court works: Section 528 BNSS and Article 226, the Bhajan Lal grounds, quashing on settlement, and the limits on the power.",
+ "court": "Delhi High Court",
+ "topic": "Criminal",
+ "glyph": "S. 528",
+ "excerpt": "How a High Court can quash an FIR under Section 528 BNSS and Article 226, the Bhajan Lal grounds, quashing on settlement and the limits on the power.",
+ "image_alt": "Supreme Court of India building, New Delhi, illustrating quashing of FIR in High Court under Section 528 BNSS",
+ "keywords_meta": "quashing of fir in high court, quashing of fir, section 528 bnss, section 482 crpc, fir quashing on compromise, bhajan lal guidelines",
+ "links": [
+  ["<em>State of Haryana v. Bhajan Lal</em>", "https://indiankanoon.org/doc/1033637/"],
+  ["<em>Neeharika Infrastructure v. State of Maharashtra</em>", "https://api.sci.gov.in/supremecourt/2020/21426/21426_2020_36_1502_27516_Judgement_13-Apr-2021.pdf"]
+ ],
+ "sources": "Bharatiya Nagarik Suraksha Sanhita, 2023, Section 528; Code of Criminal Procedure, 1973, Section 482; Constitution of India, Article 226; <em>State of Haryana v. Bhajan Lal</em> 1992 Supp (1) SCC 335; <em>Gian Singh v. State of Punjab</em> (2012); <em>Neeharika Infrastructure v. State of Maharashtra</em> (2021).",
+ "faq": [
+  ["Which court can quash an FIR?", "The High Court. It can do so under its inherent powers, now preserved by Section 528 of the BNSS (earlier Section 482 CrPC), and under Article 226 of the Constitution. A Sessions Court or Magistrate does not have this power."],
+  ["Can an FIR be quashed after a compromise?", "Often, yes, if the dispute is mainly private, such as a commercial, financial, matrimonial or family dispute. In Gian Singh v. State of Punjab (2012), the Supreme Court said heinous offences such as murder, rape and dacoity, and offences under special laws like the Prevention of Corruption Act, should not be quashed merely because of a settlement."],
+  ["Is Section 482 BNSS the provision for quashing an FIR?", "No. Under the BNSS, Section 482 deals with anticipatory bail. The inherent powers of the High Court, used for quashing, are now in Section 528 of the BNSS."],
+  ["Will the High Court examine evidence in a quashing petition?", "Generally not. The court looks at whether the allegations, taken as they stand, disclose an offence or whether the case is an abuse of process. It does not decide disputed facts, which are left to investigation and trial."]
+ ]
+}
